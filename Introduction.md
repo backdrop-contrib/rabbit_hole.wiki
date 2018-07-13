@@ -1,0 +1,3 @@
+The Rabbit Hole module is a Drupal 7 port: https://www.drupal.org/project/rabbit_hole
+
+...more to come soon...
